@@ -30343,5 +30343,12 @@
     "author": "vofen",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Copies ChatGPT Web Viewer responses as Markdown with strict KaTeX-to-LaTeX conversion.",
     "repo": "vofen430/obsidian-chatgpt-math-clipboard"
+  },
+  {
+    "id": "lore-graph",
+    "name": "Lore Graph",
+    "author": "Pierre Bisiaux",
+    "description": "Hide whole folders from the graph view and reveal their notes on demand by clicking a related node.",
+    "repo": "Bisiaux-dev/obsidian-lore-graph"
   }
 ]
